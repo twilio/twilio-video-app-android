@@ -2,6 +2,10 @@
 
 ## 0.178 (Not released yet)
 
+### Dependency Upgrades
+
+* Updated Twilio Video SDK version to 7.11.0
+
 ### Bug Fixes
 
 * Fix foreground service crash when app is backgrounded during room connection.
